@@ -19,17 +19,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "6b467d3aa44aa0e8effa8016c0891fe42b403cf7",
     "author": "Israel Antezana Rojas",
     "commit": {
       "date": "2025-12-06T16:30:12.000Z",
       "message": "feat: nueva funcion restar",
-      "url": "/commit/HEAD"
+      "url": "/commit/6b467d3aa44aa0e8effa8016c0891fe42b403cf7"
     },
     "stats": {
       "total": 8,
       "additions": 7,
       "deletions": 1,
+      "date": "2025-12-06"
+    },
+    "coverage": 100,
+    "test_count": 2,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Israel Antezana Rojas",
+    "commit": {
+      "date": "2025-12-06T16:31:26.000Z",
+      "message": "Refactoring: en realidad se cambia funcionalida",
+      "url": "/commit/HEAD"
+    },
+    "stats": {
+      "total": 4,
+      "additions": 2,
+      "deletions": 2,
       "date": "2025-12-06"
     },
     "coverage": 100,

@@ -10,6 +10,6 @@ describe("Sumar", () => {
   });
 });
 
-function restar() {
-  return 1;
+function restar(a, b) {
+  return a - b;
 }

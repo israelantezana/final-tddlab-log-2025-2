@@ -30,9 +30,23 @@
     "testId": 1
   },
   {
-    "commitId": "HEAD",
+    "commitId": "6b467d3aa44aa0e8effa8016c0891fe42b403cf7",
     "commitName": "feat: nueva funcion restar",
     "commitTimestamp": 1765038612827,
     "testId": 1
+  },
+  {
+    "numPassedTests": 2,
+    "failedTests": 0,
+    "numTotalTests": 2,
+    "timestamp": 1765038649894,
+    "success": true,
+    "testId": 2
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "Refactoring: en realidad se cambia funcionalida",
+    "commitTimestamp": 1765038687251,
+    "testId": 2
   }
 ]
